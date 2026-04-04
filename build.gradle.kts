@@ -16,7 +16,7 @@ repositories {
 }
 
 dependencies {
-    implementation(libs.spring.boot.security)
+    implementation(libs.spring.boot.security.starter)
     implementation(libs.spring.boot.security.oauth.client)
     compileOnly(libs.lombok)
     annotationProcessor(libs.lombok)
